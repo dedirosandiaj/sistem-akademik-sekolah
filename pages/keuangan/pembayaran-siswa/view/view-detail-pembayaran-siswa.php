@@ -5,8 +5,8 @@ namespace Midtrans;
 require_once dirname(__FILE__) . '../../../../../midtrans/Midtrans.php';
 // Set Your server key
 // can find in Merchant Portal -> Settings -> Access keys
-Config::$serverKey = 'SB-Mid-server-tcXDZlvYZ7pfEq15N6GpUwpG';
-Config::$clientKey = 'SB-Mid-client-dQeH8O3ZtfWLyUgM';
+Config::$serverKey = '<SERVER_KEY_MIDTRANS_ANDA>';
+Config::$clientKey = '<CLIENT_KEY_MIDTRANS_ANDA>';
 
 // non-relevant function only used for demo/example purpose
 printExampleWarningMessage();

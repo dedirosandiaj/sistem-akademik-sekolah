@@ -10,7 +10,7 @@ require_once dirname(__FILE__) . '../../../../../env/midtrans/Midtrans.php';
 
 Config::$isProduction = false;
 // Config::$serverKey = '<Server Key>';
-Config::$serverKey = 'SB-Mid-server-tcXDZlvYZ7pfEq15N6GpUwpG';
+Config::$serverKey = '<SERVER_KEY_MIDTRANS_ANDA>';
 
 // non-relevant function only used for demo/example purpose
 printExampleWarningMessage();

@@ -7,7 +7,7 @@ namespace Midtrans;
 
 require_once dirname(__FILE__) . '/../../Midtrans.php';
 
-Config::$serverKey = 'SB-Mid-server-tcXDZlvYZ7pfEq15N6GpUwpG';
+Config::$serverKey = '<SERVER_KEY_MIDTRANS_ANDA>';
 // Uncomment for append and override notification URL
 // Config::$appendNotifUrl = "https://example.com";
 // Config::$overrideNotifUrl = "https://example.com";
